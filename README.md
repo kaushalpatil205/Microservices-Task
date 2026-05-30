@@ -368,6 +368,11 @@ services:
       - order-service
 ```
 
+### Docker Execution Status
+Below is the screenshot showing the four services running smoothly in Docker
+
+![Docker Execution Status](./screenshots/08-docker-desktop-containers.png)
+
 ---
 
 ## 👨‍💻 Author
