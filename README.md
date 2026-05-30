@@ -372,7 +372,7 @@ services:
 
 ## 👨‍💻 Author
 
-- **GitHub**: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- **GitHub**: [@YOUR_USERNAME](https://github.com/kaushalpatil205)
 - **Assessment**: Microservices Containerization Assessment
 - **Score Target**: 50/50 ✅
 
